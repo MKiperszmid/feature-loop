@@ -1,0 +1,6 @@
+{
+  "name": "feature-loop",
+  "version": "1.0.0",
+  "description": "Spec, build and validate one feature in three separate Claude Code sessions: feature-spec, spec-check, feature-build, feature-validator.",
+  "author": { "name": "Martin Kiperszmid" }
+}

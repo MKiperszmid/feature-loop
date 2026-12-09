@@ -1,0 +1,14 @@
+{
+  "name": "feature-loop",
+  "owner": {
+    "name": "Martin Kiperszmid"
+  },
+  "plugins": [
+    {
+      "name": "feature-loop",
+      "source": "./",
+      "description": "Spec, build and validate one feature in three separate sessions."
+    }
+  ],
+  "description": "The feature loop: spec, build and validate one feature in three separate Claude Code sessions."
+}
